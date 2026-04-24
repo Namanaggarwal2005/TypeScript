@@ -18,3 +18,5 @@ Notes:
 5. Installation 
 Globally
 Projectr wise
+
+$ npx tsc to convert TS to JS

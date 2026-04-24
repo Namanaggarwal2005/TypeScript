@@ -1,0 +1,1 @@
+{"version":3,"file":"customType.js","sourceRoot":"","sources":["../src/customType.ts"],"names":[],"mappings":"AAIA,sHAAsH;AACtH,0DAA0D;AAC1D,SAAS,WAAW,CAAC,GAAO;IACxB,OAAM,CACF,OAAO,GAAG,KAAK,QAAQ;WACpB,OAAO,GAAG,CAAC,IAAI,KAAK,QAAQ;WAC5B,OAAO,GAAG,CAAC,KAAK,KAAK,QAAQ;WAC7B,GAAG,KAAK,IAAI,CAClB,CAAA;AACL,CAAC"}
